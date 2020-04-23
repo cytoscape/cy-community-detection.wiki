@@ -1,6 +1,8 @@
+[cdaps]: https://cdaps.readthedocs.io
+
 Welcome to the cy-community-detection wiki!
 
-Visit https://cdaps.readthedocs.io for usage documentation
+### [Click here for documentation on how to use the App][cdaps]
 
 ## For Developers
 

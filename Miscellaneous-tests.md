@@ -54,6 +54,6 @@ This page contains steps to test miscellaneous parts of CDAPS
 
 1. Click on **Apps => Community Detection => Settings**
 
-   *Verify **REST Server (app.baseurl)** *is set to* `cdservice.cytoscape.org` *and verify this value matches what was in the info icon dialog above*
+   *Verify* **REST Server (app.baseurl)** *is set to* `cdservice.cytoscape.org` *and verify this value matches what was in the info icon dialog above*
 
    **NOTE:** Known bug: [Dialog appears after X second delay](https://github.com/cytoscape/cy-community-detection/issues/7)

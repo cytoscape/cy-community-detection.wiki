@@ -71,4 +71,6 @@ This page describes manual steps to verify correct operation of CDAPS. Easiest a
 
 # Test plans
 
-* [Community Detection test plan](Community-Detection-test-plan)
+* [Miscellaneous tests](miscellaneous-tests)
+
+* [Community Detection tests](Community-Detection-tests)

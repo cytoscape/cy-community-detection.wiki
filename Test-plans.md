@@ -12,10 +12,7 @@ This page describes manual steps to verify correct operation of CDAPS. Easiest a
 
 **NOTE:** Menus will be in **bold** with *=>* denoting submenus. For example to invoke File menu then Open an operation would state: Click **File => Open** 
 
-
 --------------------
-
-**START OF TESTS**
 
 # CDAPS installation
 

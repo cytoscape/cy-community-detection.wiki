@@ -1,5 +1,15 @@
 This page contains tests related to the Community Detection side of CDAPS
 
+# Verify weight column selection warning icon appears
+
+1. Open Cytoscape (if not opened already) with CDAPS installed
+
+1. Open *Affinity Purification* network from Starter Panel
+
+1. Click **Apps => Community Detection => Run Community Detection**
+
+   `Verify
+
 # Verify info icons work in Community Detection Dialog
 
 1. Open Cytoscape (if not opened already) with CDAPS installed
@@ -49,6 +59,8 @@ This page contains tests related to the Community Detection side of CDAPS
 1. Select *Louvain* from algorithm dropdown menu. 
 
    `Verify values are still set to those updated earlier`
+
+   **NOTE:** Weight column intentionally resets back to *(none)* 
 
 1. Click **Reset to defaults**
 

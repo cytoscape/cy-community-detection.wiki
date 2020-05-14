@@ -1,6 +1,6 @@
-This page describes manual steps to verify correct operation of CDAPS.
+This page describes manual steps to verify correct operation of CDAPS. Easiest approach is to run the tests in order, but out of order is possible. Nested headers denote subtasks that depend on parent actions
 
-# Verify installation
+# CDAPS installation
 
 1. Open Cytoscape
 
@@ -8,7 +8,7 @@ This page describes manual steps to verify correct operation of CDAPS.
 
    *The App should install successfully*
 
-# Verify correct interaction when no network is in view
+# Correct interaction when no network is in view
 
 1. Open Cytoscape (if not opened already) with CDAPS installed
 
@@ -20,7 +20,7 @@ This page describes manual steps to verify correct operation of CDAPS.
 
    *A dialog mentioned there is no network to analyze*
 
-# Verify About menu
+# About menu
 
 1. Open Cytoscape (if not opened already) with CDAPS installed
 
@@ -28,5 +28,17 @@ This page describes manual steps to verify correct operation of CDAPS.
 
    *A dialog should appear describing CDAPS with a link that when clicked opens a browser*
 
-# Verify 
+# Settings menu reset to default when REST server URL is cleared
+
+1. Open Cytoscape (if not opened already) with CDAPS installed
+
+1. Click on **Apps => Community Detection => Settings**
+
+1. Delete text in **REST Server (app.baseurl)** and click update
+
+   *Dialog should just close with no error*
+
+1. Click on **Apps => Community Detection => Settings**
+
+   *Verify* **REST Server (app.baseurl)** *is set to* `cdservice.cytoscape.org`
 

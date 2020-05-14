@@ -1,5 +1,20 @@
 This page describes manual steps to verify correct operation of CDAPS. Easiest approach is to run the tests in order, but out of order is possible. Nested headers denote subtasks that depend on parent actions
 
+Tests are setup in this format:
+
+# TEST NAME/SUMMARY
+
+1. Operation in numerical order to perform 
+   
+   `Italicized text like this will denote what to verify`
+
+  1. Sub operation dependent on current state to perform
+
+**NOTE:** Menus will be in **bold** with *=>* denoting submenus. For example to invoke File menu then Open an operation would state: Click **File => Open** 
+
+
+--------------------
+
 # CDAPS installation
 
 1. Open Cytoscape

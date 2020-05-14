@@ -53,3 +53,18 @@ This page describes manual steps to verify correct operation of CDAPS. Easiest a
 
    *Verify* **REST Server (app.baseurl)** *is set to* `cdservice.cytoscape.org` *and verify this value matches what was in the info icon dialog above*
 
+# Settings menu invalid REST server URL is set
+
+1. Open Cytoscape (if not opened already) with CDAPS installed
+
+1. Click on **Apps => Community Detection => Settings**
+
+1. Enter the following text `doesnotexist12345` in **REST Server (app.baseurl)** and click update
+
+   *Verify a dialog stating that CDAPS was unable to get a list of algorithms. Also verify an error dialog appears saying the settings have been reset to the default server*
+
+1. Click on **Apps => Community Detection => Settings**
+
+   *Verify **REST Server (app.baseurl)** *is set to* `cdservice.cytoscape.org` *and verify this value matches what was in the info icon dialog above*
+
+   **NOTE:** Known bug: [Dialog appears after X second delay](https://github.com/cytoscape/cy-community-detection/issues/7)

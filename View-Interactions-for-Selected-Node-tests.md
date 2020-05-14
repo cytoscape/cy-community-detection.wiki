@@ -36,3 +36,6 @@ This page contains tests for View Interactions for Selected Node menu option of 
 
    *Verify new network is created under parent network (network this hierarchy was derived from) showing the nodes for this hierarchy cluster node (the nodes should match the member list nodes in the hierarchy)*
 
+# Verify menu option works with save/reload sessions
+
+1. Perform steps in  

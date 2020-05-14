@@ -6,7 +6,10 @@ This page describes manual steps to verify correct operation of CDAPS. Easiest a
 
 1. Install CDAPS following [these instructions](https://cdaps.readthedocs.io/en/latest/Installation.html)
 
+   **NOTE:** *If testing an unreleased version, just click **Install from File...** button and select built jar file.*
+
    *The App should install successfully*
+   
 
 # Correct interaction when no network is in view
 

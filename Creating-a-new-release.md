@@ -32,7 +32,9 @@ Lint should not complain (oops)
 
 # Integration testing
 
-See [Integration testing](Integration-testing)
+Create jar by running ``make install``
+
+Using jar built run tests in this [Test plan](Test-plan) to verify correct behavior of CDAPS
 
 # Committing code
 

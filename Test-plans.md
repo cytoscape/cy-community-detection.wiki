@@ -32,6 +32,6 @@ This page describes manual steps to verify correct operation of CDAPS. Easiest a
 
 * [Functional Enrichment tests](Functional-Enrichment-tests)
 
-* [View Interactions for Selected Node tests](View-interactions-on-selected-node-tests)
+* [View Interactions for Selected Node tests](View-Interactions-for-Selected-Node-tests)
 
 * [View Terms for Selected Node in iQuery](View-Terms-for-Selected-Node-in-iQuery)

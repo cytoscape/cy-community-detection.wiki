@@ -1,6 +1,6 @@
 This page describes manual steps to verify correct operation of CDAPS. Easiest approach is to run the tests in order, but out of order is possible. Nested headers denote subtasks that depend on parent actions
 
-Tests are setup in this format:
+# Tests are setup in this format:
 
 # TEST NAME/SUMMARY
 
@@ -14,6 +14,8 @@ Tests are setup in this format:
 
 
 --------------------
+
+**START OF TESTS**
 
 # CDAPS installation
 

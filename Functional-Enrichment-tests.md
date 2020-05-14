@@ -36,7 +36,7 @@ This page contains tests for Functional Enrichment portion of CDAPS
 
 1. Select *gProfiler* from algorithm dropdown menu
 
-1. Change *Minimum overlap* to `10` and set values in other columns and check boxes and notes values that were changed and what the original values were.
+1. Change *Minimum overlap* to `10` and set values in other columns and check boxes and notes values that were changed and what the original values were
 
 1. Click **Cancel** to close the dialog without running Functional Enrichment
 

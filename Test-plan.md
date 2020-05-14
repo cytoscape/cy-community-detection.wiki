@@ -34,11 +34,19 @@ This page describes manual steps to verify correct operation of CDAPS. Easiest a
 
 1. Click on **Apps => Community Detection => Settings**
 
+1. Hover over info icon
+
+   *A tooltip should appear describing* **REST Server (app.baseurl)**
+
+1. Click on info icon
+
+   *A dialog should appear with more information about* **REST Server (app.baseurl)** *and include clickable links and notes about the default server, keep note of this default server value*
+
 1. Delete text in **REST Server (app.baseurl)** and click update
 
    *Dialog should just close with no error*
 
 1. Click on **Apps => Community Detection => Settings**
 
-   *Verify* **REST Server (app.baseurl)** *is set to* `cdservice.cytoscape.org`
+   *Verify* **REST Server (app.baseurl)** *is set to* `cdservice.cytoscape.org` *and verify this value matches what was in the info icon dialog above*
 

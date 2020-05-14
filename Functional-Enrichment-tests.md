@@ -2,17 +2,7 @@ This page contains tests for Functional Enrichment portion of CDAPS
 
 # Verify info icons work in Functional Enrichment Dialog
 
-1. Open Cytoscape (if not opened already) with CDAPS installed
-
-1. Open *Affinity Purification* network from Starter Panel
-
-1. Click **Apps => Community Detection => Run Community Detection**
-
-1. Select *Louvain* from algorithm dropdown menu
-
-1. Click **Run**
-
-   `Verify a new network appears and is the current network in view`
+1. [Run steps in this link to generate a hierarchy](Run-test-Community-Detection)
 
 1. Click **Apps => Community Detection => Run Functional Enrichment**
 
@@ -40,25 +30,21 @@ This page contains tests for Functional Enrichment portion of CDAPS
 
 # Verify Functional Enrichment Dialog remembers settings
 
-1. Open Cytoscape (if not opened already) with CDAPS installed
+1. If not done earlier [run steps in this link to generate a hierarchy](Run-test-Community-Detection)
 
-1. Open *Affinity Purification* network from Starter Panel
+1. Click **Apps => Community Detection => Run Functional Enrichment**
 
-1. Click **Apps => Community Detection => Run Community Detection**
+1. Select *gProfiler* from algorithm dropdown menu
 
-1. Select *Louvain* from algorithm dropdown menu
+1. Change *Minimum overlap* to `10` and set values in other columns and check boxes and notes values that were changed and what the original values were.
 
-1. Change *Cluster resolution* to `15` and set values in other columns and check boxes and notes values that were changed and what the original values were.
+1. Click **Cancel** to close the dialog without running Functional Enrichment
 
-1. Click **Cancel** to close the dialog without running Community Detection.
+1. Click **Apps => Community Detection => Run Functional Enrichment**
 
-1. Click **Apps => Community Detection => Run Community Detection**
-
-1. Select *Louvain* from algorithm dropdown menu
+1. Select *gProfiler* from algorithm dropdown menu
 
    *Verify values are still set to those updated earlier*
-
-   **NOTE:** Weight column intentionally resets back to *(none)* 
 
 1. Click **Reset to defaults**
 

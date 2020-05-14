@@ -38,4 +38,40 @@ This page contains tests for View Interactions for Selected Node menu option of 
 
 # Verify menu option works with save/reload sessions
 
-1. Perform steps in  
+1. Perform steps in test [above](View-Interactions-for-Selected-Node-tests#verify-menu-works-on-single-selected-node)
+
+1. Save Cytoscape session by clicking **File => Save As...**
+
+1. Exit Cytoscape
+
+1. Open Cytoscape
+
+1. Load session saved earlier
+
+1. Navigate to hierarchy network generated earlier
+
+1. Perform steps in test [above](View-Interactions-for-Selected-Node-tests#verify-menu-works-on-single-selected-node)
+
+   *Verify dialog appears letting one select correct parent network*
+
+1. Uncheck **Remember selection** and select correct parent network
+
+1. Click **Update**
+
+   *Verify new network is created under parent network (network this hierarchy was derived from) showing the nodes for this hierarchy cluster node (the nodes should match the member list nodes in the hierarchy)*
+
+1. Navigate to hierarchy network generated earlier
+
+1. Again perform steps in test [above](View-Interactions-for-Selected-Node-tests#verify-menu-works-on-single-selected-node)
+
+1. Check **Remember selection** and select correct parent network
+
+1. Click **Update**
+
+   *Verify new network is created under parent network (network this hierarchy was derived from) showing the nodes for this hierarchy cluster node (the nodes should match the member list nodes in the hierarchy)*
+
+1. Navigate to hierarchy network generated earlier
+
+1. Again perform steps in test [above](View-Interactions-for-Selected-Node-tests#verify-menu-works-on-single-selected-node)
+
+   *Verify this time no dialog appears and the interaction network is just displayed*

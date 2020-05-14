@@ -29,3 +29,5 @@ This page describes manual steps to verify correct operation of CDAPS. Easiest a
 * [Miscellaneous tests](miscellaneous-tests)
 
 * [Community Detection tests](Community-Detection-tests)
+
+* [Functional Enrichment tests](Functional-Enrichment-tests)

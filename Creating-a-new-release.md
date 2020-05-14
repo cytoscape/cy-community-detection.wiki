@@ -34,7 +34,7 @@ Lint should not complain (oops)
 
 Create jar by running ``make install``
 
-Using jar built run tests in this [Test plan](Test-plan) to verify correct behavior of CDAPS
+Using jar built run tests in this [Test plans](Test-plans) to verify correct behavior of CDAPS
 
 # Committing code
 

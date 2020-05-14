@@ -69,3 +69,6 @@ This page describes manual steps to verify correct operation of CDAPS. Easiest a
 
    **NOTE:** Known bug: [Dialog appears after X second delay](https://github.com/cytoscape/cy-community-detection/issues/7)
 
+# Test plans
+
+* [Community Detection test plan](Community-Detection-test-plan)
